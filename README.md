@@ -1,27 +1,27 @@
-# Hi, ich bin Gregor
+# Hi, I'm Gregor
 
-Fachinformatiker für Anwendungsentwicklung (Abschluss 02/2027) aus Grafing bei München.
-Mein Schwerpunkt liegt auf DevOps, Infrastruktur und AI Engineering.
+IT specialist for application development (apprenticeship ends 02/2027) from Grafing near Munich.
+My focus is DevOps, infrastructure and AI engineering.
 
-## Woran ich arbeite
+## What I work on
 
-- **DevOps bei der FELLOWPRO AG:** Kubernetes und Helm, GitHub-Actions-Pipelines mit Deployment-Gate, Monitoring mit Prometheus und Grafana
-- **Homelab:** fünf eigene Server mit Ubuntu, Docker, Traefik und Tailscale, Konfiguration als Code in Git, Backups
-- **Agent-Harness für Claude Code:** Sub-Agenten, MCP, Loop-Contracts mit Hooks und unabhängigem Judge-Agent
-- **922 Studio:** eigene Projekte von der Krimidinner-App bis zum Browser-Spiel Nodewar
+- **DevOps at FELLOWPRO AG:** Kubernetes and Helm, GitHub Actions pipelines with a deployment gate, monitoring with Prometheus and Grafana
+- **Home lab:** five own servers running Ubuntu, Docker, Traefik and Tailscale, configuration as code in Git, backups
+- **Agent harness for Claude Code:** sub-agents, MCP, loop contracts with hooks and an independent judge agent
+- **922 Studio:** own projects, from the Krimidinner app to the browser game Nodewar
 
 ## Stack
 
 `Python` · `Bash` · `YAML` · `Git` · `GitHub Actions` · `Docker` · `Kubernetes / Helm` · `Traefik` · `Prometheus / Grafana` · `PostgreSQL` · `FastAPI` · `TypeScript / React`
 
-## Öffentliche Projekte
+## Public projects
 
-- [922-Studio](https://github.com/922-Studio): Organisation mit allen öffentlichen Projekten
-- [workflows](https://github.com/922-Studio/workflows): wiederverwendbare GitHub-Actions-Workflows (Versionierung, Docker-Deployment, Smoke-Tests, PR-Preview-Umgebungen)
-- [Portfolio](https://github.com/922-Studio/Portfolio): mein Portfolio mit Next.js und next-intl (DE/EN)
+- [922-Studio](https://github.com/922-Studio): organization with all public projects
+- [workflows](https://github.com/922-Studio/workflows): reusable GitHub Actions workflows (versioning, Docker deployment, smoke tests, PR preview environments)
+- [Portfolio](https://github.com/922-Studio/Portfolio): my portfolio, built with Next.js and next-intl (DE/EN)
 
-Die meisten Projekte (Homelab, Samhain, Nodewar) sind privat. Sie sind im Portfolio beschrieben.
+Most projects (home lab, Samhain, Nodewar) are private. The portfolio describes them.
 
-## Kontakt
+## Contact
 
-[Portfolio](https://gregor.922-studio.com) · [LinkedIn](https://www.linkedin.com/in/gregor-krykon-11007428a/)
+[Portfolio](https://gregor.922-studio.com/en) · [LinkedIn](https://www.linkedin.com/in/gregor-krykon-11007428a/)
