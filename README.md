@@ -3,6 +3,16 @@
 IT specialist for application development (apprenticeship ends 02/2027) from Grafing near Munich.
 My focus is DevOps, infrastructure and AI engineering.
 
+```mermaid
+flowchart LR
+  G["Gregor Krykon"] --> D["DevOps<br/>Kubernetes, Helm, CI/CD, monitoring"]
+  G --> H["Home lab<br/>5 servers, Docker, Traefik, Tailscale"]
+  G --> A["AI engineering<br/>Claude Code harness, MCP, sub-agents"]
+  G --> S["922 Studio<br/>apps, games, websites"]
+  D --> F["at FELLOWPRO AG"]
+  S --> P["public repos<br/>workflows, Portfolio, Studio"]
+```
+
 ## What I work on
 
 - **DevOps at FELLOWPRO AG:** Kubernetes and Helm, GitHub Actions pipelines with a deployment gate, monitoring with Prometheus and Grafana
